@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres ser mi San Valentín?</title>
+
+    <!-- Preload critical resources -->
+    <link rel="preload" href="assets/css/fonts.css" as="style">
+    <link rel="preload" href="assets/css/main.css" as="style">
+    <link rel="preload" href="assets/css/animations.css" as="style">
+    <link rel="preload" href="assets/js/utils.js" as="script">
+
+    <!-- Preload critical fonts -->
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        as="style">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <!-- SEO and Social Meta -->
+    <meta name="description" content="Una propuesta especial de San Valentín llena de amor y diversión">
+    <meta name="author" content="San Valentín News">
+
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💕</text></svg>">
+</head>
+
+<body>
+    <!-- Background floating hearts -->
+    <div class="hearts-background" aria-hidden="true">
+        <div class="heart-float" style="left: 10%; animation-delay: 0s;">💕</div>
+        <div class="heart-float" style="left: 25%; animation-delay: 3s;">❤️</div>
+        <div class="heart-float" style="left: 40%; animation-delay: 6s;">💖</div>
+        <div class="heart-float" style="left: 55%; animation-delay: 2s;">💗</div>
+        <div class="heart-float" style="left: 70%; animation-delay: 5s;">💕</div>
+        <div class="heart-float" style="left: 85%; animation-delay: 4s;">❤️</div>
+        <div class="heart-float" style="left: 15%; animation-delay: 7s;">💖</div>
+        <div class="heart-float" style="left: 60%; animation-delay: 1s;">💗</div>
+    </div>
+
+    <!-- Initial view with envelope -->
+    <main class="initial-view" id="initialView">
+        <header>
+            <h1 class="newspaper-title">San Valentín News</h1>
+        </header>
+
+        <section class="envelope-wrapper">
+            <div class="envelope-container" id="envelopeContainer" role="img" aria-label="Sobre romántico para abrir">
+                <div class="envelope">
+                    <div class="envelope-back"></div>
+                    <div class="envelope-front"></div>
+                    <div class="letter">
+                        💌<br>Para ti
+                    </div>
+                    <div class="envelope-flap"></div>
+                </div>
+                <div class="hearts-animation" id="heartsAnimation" aria-hidden="true"></div>
+            </div>
+
+            <button class="open-button" id="openButton" onclick="openEnvelope()" aria-describedby="openInstruction">
+                💕 Ábreme 💕
+            </button>
+
+            <p class="open-instruction" id="openInstruction">Haz clic para descubrir un mensaje especial...</p>
+        </section>
+    </main>
+
+    <!-- Main content (hidden initially) -->
+    <div class="main-content" id="mainContent" role="main">
+        <!-- Section: You've been chosen -->
+        <section class="section">
+            <h2 class="chosen-title">¡TE HAN ELEGIDO!</h2>
+            <div class="chosen-content">
+                <div class="chosen-image">
+                    <img src="images/imagen3.jpeg" alt="Foto especial" class="principal-image">
+                </div>
+                <div class="chosen-text">
+                    <p>Después de una exhaustiva búsqueda entre millones de personas, hemos encontrado a la persona
+                        perfecta para celebrar el 14 de febrero: ¡TÚ, MI ROMIS!</p>
+                    <br>
+                    <p>Según fuentes cercanas a mi corazón, eres la persona ideal para vivir un San Valentín lleno de
+                        amor, risas y momentos inolvidables.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: 5 Reasons -->
+        <section class="section">
+            <div class="tickets-container" role="list" aria-label="Vales románticos">
+                <div class="ticket" role="listitem">VALE POR UNA CITA AL CINE</div>
+                <div class="ticket" role="listitem">VALE POR UNA CENA</div>
+                <div class="ticket" role="listitem">VALE POR MUCHOS BESOS</div>
+            </div>
+
+            <header class="reasons-title">
+                <h2>5 Razones</h2>
+                <p>por la que eres Mi Elección Perfecta</p>
+            </header>
+
+            <ol class="reasons-list">
+                <li><strong>1</strong> Tienes la sonrisa más linda del universo</li>
+                <li><strong>2</strong> Contigo, cualquier día se siente especial</li>
+                <li><strong>3</strong> Haces que mi corazón lata más rápido cada que te veo</li>
+                <li><strong>4</strong> Eres mi persona favorita para compartir momentos</li>
+                <li><strong>5</strong> No imagino a nadie más a mi lado en este San Valentín</li>
+            </ol>
+        </section>
+
+        <!-- Section: Signs -->
+        <section class="section">
+            <header class="signals-title">
+                <h3>Investigación Especial:</h3>
+                <h2>Señales que Debes Decir que "Sí"</h2>
+            </header>
+
+            <p class="signals-subtitle">Estudios recientes han demostrado que:</p>
+
+            <ul class="signals-list">
+                <li>Si estás leyendo esto significa que el destino nos ha unido.</li>
+                <li>Si haz sonreído al menos una vez, es una señal obvia.</li>
+                <li>Si te gusta los arándanos, somos un match perfecto.</li>
+            </ul>
+
+            <aside class="forecast">
+                <h3>💕 Pronóstico del Amor para el 14 de Febrero</h3>
+                <p><strong>100% de posibilidades de cariño y risas.</strong></p>
+                <p><strong>Altas probabilidades de una cita especial.</strong></p>
+                <p><strong>Advertencia: Puede haber exceso de amor!!!</strong></p>
+            </aside>
+        </section>
+
+        <!-- Section: Photo gallery -->
+        <section class="section">
+            <div class="photo-gallery">
+                <h2 class="gallery-title">Nuestros Momentos Especiales 💕</h2>
+                <div class="gallery-grid" role="list" aria-label="Galería de fotos especiales">
+                    <div class="gallery-item" role="listitem">
+                        <img src="images/imagen2.jpeg" alt="Momento especial 1">
+                    </div>
+                    <div class="gallery-item" role="listitem">
+                        <img src="images/imagen_principal.jpeg" alt="Momento especial 2">
+                    </div>
+                    <div class="gallery-item" role="listitem">
+                        <img src="images/imagen4.jpeg" alt="Momento especial 3">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: The big question -->
+        <section class="section final-question">
+            <h2>¡La Gran Pregunta!</h2>
+            <p>Después de analizar los hechos, recopilar datos y<br>comprobar la química innegable entre nosotros...</p>
+
+            <div class="big-question">
+                <span>¿Quieres ser mi</span><br>
+                <span>San Valentín?</span>
+            </div>
+        </section>
+
+        <!-- Section: Answers -->
+        <section class="section answer-section">
+            <h3>Marca tu respuesta:</h3>
+
+            <div class="button-container">
+                <button class="answer-button yes-button" onclick="handleYesClick()"
+                    aria-label="Respuesta entusiasta: Obvio, me muero de la emoción">
+                    OBVIO, me muero de la emoción
+                </button>
+
+                <button class="answer-button no-button" id="noButton" aria-label="Botón esquivo que se mueve">
+                    No jaja
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Celebration modal -->
+    <div class="modal" id="successModal" role="dialog" aria-labelledby="modalTitle" aria-describedby="modalDescription"
+        aria-hidden="true">
+        <div class="modal-content">
+            <div class="modal-hearts" aria-hidden="true">💖💕💗💝💓</div>
+            <h2 id="modalTitle">¡YUJUU! 🎉</h2>
+            <p id="modalDescription">¡Sabía que dirías que sí!</p>
+            <p>¡Este será el mejor San Valentín de nuestras vidas! 💕</p>
+            <div class="modal-hearts" aria-hidden="true">💖💕💗💝💓</div>
+            <button class="close-modal" onclick="closeModal()" aria-label="Cerrar ventana de celebración">¡Qué emoción!
+                💖</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
